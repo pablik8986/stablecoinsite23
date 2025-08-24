@@ -1,0 +1,21 @@
+Here's the updated version with only USDT, USDC, and DAI stablecoins:
+
+Changes made:
+
+Reduced to 3 stablecoins only: USDT, USDC, and DAI
+
+Enhanced styling for each:
+
+USDT: Green gradient (Tether's brand colors)
+
+USDC: Blue gradient (Circle's brand colors)
+
+DAI: Orange gradient (MakerDAO's brand colors)
+
+Added subtle borders to make the coins more defined
+
+Slightly reduced spawn frequency (every 2.5 seconds instead of 2 seconds) since there are fewer coin types
+
+Adjusted initial spawn timing to create a more balanced appearance
+
+The animation now focuses on the three most popular and recognized stablecoins, creating a cleaner and more focused visual effect while maintaining the dynamic floating animation.
